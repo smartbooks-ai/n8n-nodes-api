@@ -39,10 +39,11 @@
 	},
 	"devDependencies": {
 		"@n8n/node-cli": "*",
+		"@typescript/native": "npm:typescript@^7.1.2",
 		"eslint": "10.17.0",
 		"prettier": "^3.8.1",
 		"release-it": "^21.0.0",
-		"typescript": "^7.1.2"
+		"typescript": "npm:@typescript/typescript6@^6.0.2"
 	},
 	"peerDependencies": {
 		"n8n-workflow": "*"
